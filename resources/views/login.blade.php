@@ -29,7 +29,7 @@
           </a>
           <h1 class="h6 mb-3">RidhoSpeed</h1>
           <div class="form-group">
-            <label for="inputEmail" class="sr-only">Email address</label>
+            <label for="inputEmail" class="sr-only">Alamat Email</label>
             <input type="email" id="inputEmail" name="email" class="form-control form-control-lg" placeholder="Email address" required="" autofocus="">
           </div>
           <div class="form-group">
